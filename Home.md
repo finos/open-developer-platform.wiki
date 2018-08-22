@@ -41,34 +41,3 @@ If you are an **API provider**, working with some of our members or other firms 
 **Everyone is welcome to read, listen and submit feedback** to the group; all our content and conversations are (and will be) public.
 
 [Google Slides](https://docs.google.com/presentation/d/e/2PACX-1vToLxZQ_qF6tmvXnY1gQZNRFs8uNlBBV5bRBWyWr0qzojbgQ-bjV1Hvcf8pJhCJe2y3UWTvIHZC7WNr/embed?start=false&loop=false&delayms=3000)
-
-## First Steps
-1. **Review** [meeting notes](https://github.com/finos-fdx/odp-wiki/wiki/_Sidebar%5B2018-07-25-Meeting-notes%5D) of previous meetings
-2. **Sign up to the** [fdx-odp@finos.org](mailto:fdx-odp@finos.org) **mailing list** and check the [web archive](https://groups.google.com/a/finos.org/forum/#!forum/fdx-odp)
-3. **Add the ODP Working Group call to your calendar:** Wednesdays, 7am PT, bi-weekly (see dial-in info below)
-4. **Ping team members on [Symphony](https://symphony.com/)**, the secure chat platform for the financial world
-
-## Take action
-- [Bank developer - Cannot access ODP component](https://finosfoundation.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10004&amp;priority=3&amp;issuetype=10001&amp;summary=Bank%20developer%20-%20Cannot%20access%20ODP%20Component%0D%0A&amp;description=%23%20%2AURL%20of%20the%20ODP%20component%20you%27re%20trying%20to%20access%2A%0D%0A%23%20%2AWhat%20is%20the%20problem%20you%27re%20facing%3F%2A%0D%0A%23%20%2AWho%20is%20your%20employer%20%28optional%29%3F%2A%0D%0A%23%20%2ADo%20you%20known%20if%20there%20is%20any%20restriction%20on%20your%20workstation%20that%20may%20cause%20this%20issue%3F%2A%20If%20yes%2C%20which%20ones%3F%0D%0A%23%20%2ADo%20you%20know%20if%20there%20is%20any%20restriction%20on%20the%20network%20you%27re%20currently%20connected%20to%2C%20that%20may%20cause%20this%20issue%3F%2A%20If%20yes%2C%20which%20ones%3F%0D%0A%23%20%2ADo%20you%20have%20access%20to%20an%20alternative%20online%20service%2Fplatform%20that%20delivers%20the%20same%20use%20case%3F%2A)
-- [Software vendor - Proposing new ODP component](https://finosfoundation.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10004&priority=3&issuetype=10001&summary=%0D%0ASoftware%20vendor%20-%20Proposing%20new%20ODP%20Component%0D%0A&description=%23%20%2AName%20of%20the%20product%2A%0D%0A%23%20%2AWhere%20would%20you%20add%20this%20component%2C%20within%20the%20ODP%20Developer%20Experience%20pipeline%3F%2A%20%28see%20ODP%20diagram%29%0D%0A%23%20%2AIs%20this%20product%20already%20offered%20online%3F%2A%0D%0A%23%20%2AIs%20it%20free%20for%20open%20source%20projects%3F%2A%20If%20so%2C%20how%20to%20apply%20for%20an%20OSS%20license%3F%0D%0A%23%20%2ADo%20you%20have%20resources%20to%20commit%2A%20in%20order%20to%20deploy%20the%20product%20as%20an%20ODP%20component%2C%20manage%2Fautomate%20user%20provisioning%20and%20integrate%20with%20the%20other%20ODP%20components%3F)
-- [API provider - Host new API on ODP](https://finosfoundation.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10004&priority=3&issuetype=10001&summary=%0D%0AAPI%20provider%20-%20Host%20new%20API%20on%20ODP&description=%23%20%2AName%20and%20URL%20of%20the%20API%2A%0D%0A%23%20%2AIs%20your%20API%20already%20offered%20online%3F%2A%0D%0A%23%20%2AIs%20there%20any%20trial%20or%20freemium%20access%20to%20your%20API%3F%2A%20If%20so%2C%20how%20to%20apply%3F%0D%0A%23%20%2ADo%20you%20have%20resources%20to%20commit%20in%20order%20to%20deploy%20the%20API%20in%20ODP%2C%20manage%2Fautomate%20user%20provisioning%20and%20integrate%20with%20the%20other%20ODP%20components%3F%2A)
-
-# ODP development board
-Current sprint
-
-| Key | Summary | Created |
-|---|---|---|
-| [ODP-17](https://finosfoundation.atlassian.net/browse/ODP-17?src=confmacro) | [Test GitHub Wiki for ODP Working Group](https://finosfoundation.atlassian.net/browse/ODP-17?src=confmacro) | Aug 20, 2018 14:52 |
-
-Backlog
-
-| Key | Summary | Created |
-|-----|---------|---------|
-| [ODP-16](https://finosfoundation.atlassian.net/browse/ODP-16) | [Bot GitHub ChatOps - Discuss changes proposed by PRs](https://finosfoundation.atlassian.net/browse/ODP-16) | Jul 30, 2018 09:52 |
-| [ODP-14](https://finosfoundation.atlassian.net/browse/ODP-14) | [Redeploy FINOS CLA bot using AWS Serverless Framework and S3](https://finosfoundation.atlassian.net/browse/ODP-14) | Jul 25, 2018 13:26 |
-| [ODP-13](https://finosfoundation.atlassian.net/browse/ODP-13) | [Enforce (by documenting and socialising) FINOS "mark" on any artifact that is released under FINOS umbrella](https://finosfoundation.atlassian.net/browse/ODP-13) | Jul 24, 2018 18:54 |
-| [ODP-12](https://finosfoundation.atlassian.net/browse/ODP-12) | [Contribute Openshift templates as part of finos-dev-toolchain project](https://finosfoundation.atlassian.net/browse/ODP-12) | Jul 23, 2018 11:24 |
-| [ODP-11](https://finosfoundation.atlassian.net/browse/ODP-11) | [Need to ensure any user can manage a mailing list](https://finosfoundation.atlassian.net/browse/ODP-11) | May 14, 2018 15:58 |
-
-Backlog with GitHub issues
-- https://github.com/finos-fdx/odp-wiki/issues/1
