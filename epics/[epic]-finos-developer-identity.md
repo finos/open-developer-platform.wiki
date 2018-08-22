@@ -15,7 +15,7 @@ The identity data is stored in a private database, along with the signed [CCLAs]
 - [ODP-4](finosfoundation.atlassian.net/browse/ODP-4)
 
 ## FINOS identity bot
-Email and Symphony chat are (based on the metrics we collected for the last 20 months) the most accessible and common communication platform across FINOS members, and given that bots have been already implemented to solve similar accessibility issues (see bot-github-chatops), we could adopt a similar approach to manage developer identities.
+Email and Symphony chat are (based on the metrics we collected for the last 20 months) the most accessible and common communication platform across FINOS members, and given that bots have been already implemented to solve similar accessibility issues (see [bot-github-chatops](https://github.com/finos-osr/bot-github-chatops)), we could adopt a similar approach to manage developer identities.
 
 The FINOS ID bot would run continuously (on FINOS containerised infrastructure) and is configured with a list of point of contacts (extracted from FINOS organisations metadata) that are email addresses (or Symphony users) allowed to submit commands; any other message sent by any other user will be ignored. All FINOS staff will be able to use this bot.
 
