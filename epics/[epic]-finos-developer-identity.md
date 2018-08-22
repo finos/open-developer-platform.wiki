@@ -23,7 +23,7 @@ The bot will restrict point of contacts operations only on identities affiliated
 
 ## Sign Up Form ([ODP-1]((finosfoundation.atlassian.net/browse/ODP-1)))
 
-Build a sign up form on www.finos.org/odp, open to everyone, with a Submit button and the following fields:
+Build a sign up form on [finos.org/odp](http://www.finos.org/odp), open to everyone, with a Submit button and the following fields:
 - Full name (mandatory)
 - Organisation (mandatory)
 - Corporate email address (mandatory)
