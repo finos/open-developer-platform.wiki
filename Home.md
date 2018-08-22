@@ -40,4 +40,4 @@ If you are an **API provider**, working with some of our members or other firms 
 
 **Everyone is welcome to read, listen and submit feedback** to the group; all our content and conversations are (and will be) public.
 
-[Google Slides](https://docs.google.com/presentation/d/e/2PACX-1vToLxZQ_qF6tmvXnY1gQZNRFs8uNlBBV5bRBWyWr0qzojbgQ-bjV1Hvcf8pJhCJe2y3UWTvIHZC7WNr/embed?start=false&loop=false&delayms=3000)
+[![Google Slides](https://cdn2.hubspot.net/hubfs/2419532/Screen%20Shot%202018-08-22%20at%2015.26.05.png)](https://docs.google.com/presentation/d/2PACX-1vToLxZQ_qF6tmvXnY1gQZNRFs8uNlBBV5bRBWyWr0qzojbgQ-bjV1Hvcf8pJhCJe2y3UWTvIHZC7WNr/pub?w=691&h=431)
