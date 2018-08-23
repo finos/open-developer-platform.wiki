@@ -1,5 +1,3 @@
-[![Google Slides](https://cdn2.hubspot.net/hubfs/2419532/Screen%20Shot%202018-08-22%20at%2015.26.05.png)](https://docs.google.com/presentation/d/e/2PACX-1vToLxZQ_qF6tmvXnY1gQZNRFs8uNlBBV5bRBWyWr0qzojbgQ-bjV1Hvcf8pJhCJe2y3UWTvIHZC7WNr/embed?start=false&loop=false&delayms=3000)
-
 # The Team
 - [Maurizio Pillitu](https://github.com/maoo)
 - [Diane Mueller](https://github.com/dmueller2001)
@@ -10,6 +8,9 @@
 - [FINOS code hosting and issue accessibility](https://github.com/finos-fdx/odp-wiki/wiki/%5Bepic%5D-finos-code-hosting-and-issues-accessibility)
 - [ODP Service Catalog](https://github.com/finos-fdx/odp-wiki/wiki/%5Bepic%5D-odp-service-catalog)
 - [Wiki accessibility](https://github.com/finos-fdx/odp-wiki/wiki/%5Bepic%5D-wiki-accessibility)
+
+# ODP slides
+[![Google Slides](https://cdn2.hubspot.net/hubfs/2419532/Screen%20Shot%202018-08-22%20at%2015.26.05.png)](https://docs.google.com/presentation/d/e/2PACX-1vToLxZQ_qF6tmvXnY1gQZNRFs8uNlBBV5bRBWyWr0qzojbgQ-bjV1Hvcf8pJhCJe2y3UWTvIHZC7WNr/embed?start=false&loop=false&delayms=3000)
 
 ## When we meet
 - **Wednesdays 11am ET, bi-weekly, next on September 5 2018**
