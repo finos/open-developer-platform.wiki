@@ -10,9 +10,9 @@
 - [Wiki accessibility](https://github.com/finos-fdx/odp-wiki/wiki/%5Bepic%5D-wiki-accessibility)
 
 ## When we meet
-- Wednesdays 11am ET, bi-weekly, next on September 5 2018
-- [WebEx URL](https://finos.webex.com/finos/j.php?MTID=m45e6947c6bbc629b41e267ec728bb607) (meeting number: 660 081 445)
-- By phone: +1-240-454-0879 (US/Canada), +44-20319-88141 (UK)
+- **Wednesdays 11am ET, bi-weekly, next on September 5 2018**
+- [**WebEx URL**](https://finos.webex.com/finos/j.php?MTID=m45e6947c6bbc629b41e267ec728bb607) (meeting number: 660 081 445)
+- **By phone**: +1-240-454-0879 (US/Canada), +44-20319-88141 (UK)
 
 ## First Steps
 1. **Review** [meeting notes](https://github.com/finos-fdx/odp-wiki/wiki/_Sidebar%5B2018-07-25-Meeting-notes%5D) of previous meetings
