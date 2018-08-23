@@ -19,7 +19,7 @@ The Working Group **collaboratively maintains a [prioritized backlog](https://fi
 The ODP Working Group validates requirements with the Developer Experience Working Group to ingest their established best practices and seek guidance when needed.
 
 The ODP Working Group was **approved by the PMC on 21 June 2018.**
-![The New Landscape](https://finosfoundation.atlassian.net/wiki/download/thumbnails/243859459/The%20new%20FDX:ODP%20Landscape.png)
+![The New Landscape](https://www.finos.org/hs-fs/hubfs/FINOS/website/pages/odp/ODP.png?t=1535018814377&width=2250&name=ODP.png)
 
 # What is the Open Developer Platform
 The Open Developer Platform (ODP) is a **fully hosted developer platform** offered free of charge **to all our software contributors**; it is composed of **communication and software development tools**, and can be plugged with additional build automations tools.
