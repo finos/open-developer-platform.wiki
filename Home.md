@@ -39,5 +39,3 @@ If you're a **software vendor** providing **build automation** for open source s
 If you are an **API provider**, working with some of our members or other firms in the financial world, we can host your API on ODP: the full FINOS Community can get to know your technology, and contributors will get free and preferred access to the API, delivering a first-class onramp experience for developers.
 
 **Everyone is welcome to read, listen and submit feedback** to the group; all our content and conversations are (and will be) public.
-
-[![Google Slides](https://cdn2.hubspot.net/hubfs/2419532/Screen%20Shot%202018-08-22%20at%2015.26.05.png)](https://docs.google.com/presentation/d/e/2PACX-1vToLxZQ_qF6tmvXnY1gQZNRFs8uNlBBV5bRBWyWr0qzojbgQ-bjV1Hvcf8pJhCJe2y3UWTvIHZC7WNr/embed?start=false&loop=false&delayms=3000)
