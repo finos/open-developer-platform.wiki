@@ -4,7 +4,7 @@ In order to build an infrastructure whose main purpose is to enable a highly reg
 
 - **FINOS Team** to store and maintain CLAs signed by firms and individuals, which is used to enforce IP compliance across all hosted code (CLA bot)
 - **FINOS Members** to have direct control over their employee accessibility (grant and revoke)
-- **FINOS Contributors** to self sign up, providing their corporate identity (ie email and GitHub ID) - this is not relevant for OSR
+- **FINOS Contributors** to self sign up, providing their corporate identity (ie email and GitHub ID)
 
 Right now the FINOS team tracks all this data internally, by reacting to the contributions coming from [GitHub](http://github.com/finos) (for code hosting), [Atlassian Confluence Cloud](http://finosfoundation.atlassian.net/wiki) (for Wiki) and [Google Groups](https://groups.google.com/a/finos.org) (for mailing-lists); as a result, requirements #2 and #3 are not currently satisfied.
 
