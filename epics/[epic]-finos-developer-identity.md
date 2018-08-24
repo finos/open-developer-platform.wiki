@@ -19,7 +19,7 @@ Email and Symphony chat are (based on the metrics we collected for the last 20 m
 
 The FINOS ID bot would run continuously (on FINOS containerised infrastructure) and is configured with a list of point of contacts (extracted from FINOS internal metadata) that are email addresses (or Symphony users) allowed to submit commands; any other message sent by any other user will be ignored. All FINOS staff will be able to use this bot.
 
-The bot will restrict point of contacts operations only on identities affiliated with their firm; for example, the point of contact for Morgan Stanley will be restricted to only manage identities @morganstanley.com .
+The bot will restrict point of contacts operations only on identities affiliated with their firm; for example, the point of contact for MyFirm will be restricted to only manage identities @myfirm.com .
 
 ## Sign Up Form ([ODP-1]((finosfoundation.atlassian.net/browse/ODP-1)))
 
