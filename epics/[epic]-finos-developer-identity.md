@@ -27,7 +27,8 @@ Build a sign up form on [finos.org/odp](http://www.finos.org/odp), open to every
 - Full name (mandatory)
 - Organisation (mandatory)
 - Corporate email address (mandatory)
-- GitHub ID (optional)
+- GitHub Project URL (mandatory)
+- GitHub ID (mandatory)
 - Personal email address (optional)
 - Trial access to hosted platforms, ie Symphony API (multi-select checkbox)
 
